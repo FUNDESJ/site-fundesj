@@ -85,18 +85,6 @@ function Home() {
                             Inscrições Inclusão Digital 2026
                         </button>
                     </Link>
-
-                    <a
-                        href="https://forms.gle/LnP8U3SDt7wyVHFEA"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inscricao-link"
-                    >
-                        <button className="inscricao-btn avjas-btn">
-                            Inscrições Seminário AVJAS
-                        </button>
-                    </a>
-
                     {/*  <a 
                         href="https://forms.gle/WXhmbwEmdcsLyWhX7" 
                         target="_blank" 
@@ -108,7 +96,6 @@ function Home() {
                             <span className="btn-arrow">→</span>
                         </button>
                     </a> */}
-
                     {/* <a
                         href="https://drive.google.com/file/d/184FBJhVyv6voc1H2Hlf-bl8RVMTiXbci/view?usp=sharing"
                         target="_blank"
@@ -119,7 +106,6 @@ function Home() {
                             Confira aqui a lista completa dos resultados dos sorteios das turmas da Escola de Oleiros Joaquim Antônio de Medeiros e da Oficina do Teatro Adolpho Mello, bem como os editais publicados anteriormente.                            <span className="btn-arrow">→</span>
                         </button>
                     </a> */}
-
                 </div>
             </div>
 
