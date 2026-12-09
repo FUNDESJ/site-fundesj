@@ -23,7 +23,7 @@ function Contato() {
                     
                     <p>
                         <FaPhone style={{ marginRight: '10px', color: '#3498db' }} />
-                        (48) 3381-0010
+                        (48) 3381-0070
                     </p>
                     
                     <p onClick={handleWhatsappClick}>

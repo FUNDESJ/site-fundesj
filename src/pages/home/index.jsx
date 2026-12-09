@@ -82,7 +82,7 @@ function Home() {
 
                     <Link to="/idbasico/inscricoes" className="inscricao-link">
                         <button className="inscricao-btn">
-                            Inscrições Inclusão Digital 2026
+                            Inscrições Inclusão Digital 2027
                         </button>
                     </Link>
                     {/*  <a 
@@ -92,7 +92,7 @@ function Home() {
                         className="inscricao-link"
                     >
                         <button className="inscricao-btn teatro-btn">
-                            Inscrições Oficina de Teatro 2026
+                            Inscrições Oficina de Teatro 2027
                             <span className="btn-arrow">→</span>
                         </button>
                     </a> */}

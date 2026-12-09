@@ -48,9 +48,15 @@ function Equipe() {
     },
     {
       name: "Arianni de Campos",
-      position: "Universitário de Tecnologia",
+      position: "Universitária de Tecnologia",
       email: "tecnologia@fundesj.com.br",
       category: "technology"
+    },
+    {
+      name: "Gustavo Gerlach Furtado",
+      position: "Assessor Administrativo",
+      email: "tecnologia@fundesj.com.br",
+      category: "admin"
     },
     {
       name: "Bernardo Ghinato Goelzer",
@@ -84,6 +90,12 @@ function Equipe() {
     },
     {
       name: "Roger Porton Kuntze",
+      position: "Universitário de Tecnologia",
+      email: "tecnologia@fundesj.com.br",
+      category: "technology"
+    },
+    {
+      name: "João Vitor Wolff Morfim",
       position: "Universitário de Tecnologia",
       email: "tecnologia@fundesj.com.br",
       category: "technology"

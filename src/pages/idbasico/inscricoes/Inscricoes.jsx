@@ -454,8 +454,7 @@ export default function Inscricoes() {
                             <div className="form-group">
                                 <label htmlFor="localAula">Onde prefere assistir às aulas? *</label>
                                 <div className="radio-group">
-                                    {/* CATI — Temporariamente desativado. Para reativar, remover este comentário e o fechamento abaixo. */}
-                                    {/* <label className={`radio-option ${isLoading ? 'disabled' : ''}`}>
+                                    <label className={`radio-option ${isLoading ? 'disabled' : ''}`}>
                                         <input
                                             type="radio"
                                             name="local"
@@ -467,7 +466,7 @@ export default function Inscricoes() {
                                         />
                                         <div className="radio-custom"></div>
                                         <span>CATI — Centro de Atenção à Terceira Idade</span>
-                                    </label> */}
+                                    </label>
 
                                     <label className={`radio-option ${isLoading ? 'disabled' : ''}`}>
                                         <input
@@ -483,8 +482,7 @@ export default function Inscricoes() {
                                         <span>SERRARIA — Vespertino 14h às 16h</span>
                                     </label>
 
-                                    {/* UNIASSELVI — Temporariamente desativado. Para reativar, remover este comentário e o fechamento abaixo. */}
-                                    {/* <label className={`radio-option ${isLoading ? 'disabled' : ''}`}>
+                                    <label className={`radio-option ${isLoading ? 'disabled' : ''}`}>
                                         <input
                                             type="radio"
                                             name="local"
@@ -496,7 +494,7 @@ export default function Inscricoes() {
                                         />
                                         <div className="radio-custom"></div>
                                         <span>UNIASSELVI (Forquilhinhas) — Vespertino 14h às 16h</span>
-                                    </label> */}
+                                    </label>
                                 </div>
                             </div>
 

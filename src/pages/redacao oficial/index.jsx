@@ -201,7 +201,7 @@ const RedacaoOficial = () => {
 
                         <div className="ro-info-card">
                             <h3 className="ro-info-title">INFORMAÇÕES</h3>
-                            <p className="ro-info-text">Qualquer dúvida ou informação adicional contate-nos pelo email, WhatsApp (48) 3381-0009 ou telefone (48) 3381-0010</p>
+                            <p className="ro-info-text">Qualquer dúvida ou informação adicional contate-nos pelo email, WhatsApp (48) 3381-0009 ou telefone (48) 3381-0070</p>
                         </div>
                     </div>
                 </section>
